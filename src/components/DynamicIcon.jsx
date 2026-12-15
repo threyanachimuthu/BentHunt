@@ -1,0 +1,73 @@
+import React from 'react';
+import {
+  Hash,
+  Percent,
+  Scale,
+  BarChart2,
+  TrendingUp,
+  Landmark,
+  Clock,
+  Gauge,
+  Shuffle,
+  Dices,
+  PieChart,
+  ListOrdered,
+  Binary,
+  Users,
+  Compass,
+  GitCompare,
+  CircleDot,
+  LayoutGrid,
+  BookOpen,
+  Award,
+  Calculator,
+  Cpu,
+  Crown,
+  Crosshair,
+  Target,
+  Flame,
+  Zap,
+  CheckCircle2,
+  Sparkles,
+  Shield,
+  Layers
+} from 'lucide-react';
+
+const ICON_MAP = {
+  Hash,
+  Percent,
+  Scale,
+  BarChart2,
+  TrendingUp,
+  Landmark,
+  Clock,
+  Gauge,
+  Shuffle,
+  Dices,
+  PieChart,
+  ListOrdered,
+  Binary,
+  Users,
+  Compass,
+  GitCompare,
+  CircleDot,
+  LayoutGrid,
+  BookOpen,
+  Award,
+  Calculator,
+  Cpu,
+  Crown,
+  Crosshair,
+  Target,
+  Flame,
+  Zap,
+  CheckCircle2,
+  Sparkles,
+  Shield,
+  Layers
+};
+
+export function DynamicIcon({ name, size = 20, color, className }) {
+  const Icon = ICON_MAP[name] || BookOpen;
+  return <Icon size={size} color={color} className={className} />;
+}
